@@ -193,5 +193,3 @@ Swagger is available in non-production environments. The website assistant requi
 Developed collaboratively during the Sanad backend engineering training program. This portfolio acknowledges the team and the original repository rather than presenting the entire project as an individual implementation.
 
 ---
-
-*Scope: This overview reflects the supplied `last_version.zip` source snapshot and previously supplied CI/CD workflow files. Ordinary customer order cancellation and Telegram AI integration are not presented as completed features. No current live-site check, test run, coverage measurement or performance benchmark is claimed.*
